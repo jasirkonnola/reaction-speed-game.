@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Reaction Speed Game</title>
+  <style>
+    body {
+      margin: 0; 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #111;
+      color: white;
+      font-family: Arial;
+      flex-direction: column;
+    }
+    #target {
+      width: 60px;
+      height: 60px;
+      background: red;
+      border-radius: 50%;
+      position: absolute;
+      cursor: pointer;
+      display: none;
+    }
+    #leaderboard {
+      margin-top: 20px;
+      width: 300px;
+      text-align: center;
+    }
+    table {
+      width: 100%;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Reaction Speed Game</h1>
+<button onclick="startGame()">Start</button>
+
+<div id="target"></div>
+
+<div id="leaderboard">
+  <h3>Top Scores</h3>
+  <table id="scoresTable"></table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
